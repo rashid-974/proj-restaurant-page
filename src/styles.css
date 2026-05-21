@@ -1,0 +1,132 @@
+body {
+    background-color: #6D2932;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    height: 100vh;
+}
+
+header {
+    background-color: #561C24;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    width: 100%;
+}
+
+
+header button {
+    background-color: #561C24;
+    border: 0;
+    color: #E8D8C4;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+h1 {
+    color: #E8D8C4;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 90px;
+}
+
+nav {
+    margin-right: 90px;
+}
+
+#main-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-box-text {
+    margin-left: 100px;
+}
+
+
+.main-box-text h2 {
+    font-size: 100px;
+    color: #C7B7A3;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+}
+
+.main-box-text p {
+    font-size: 18px;
+    color: #C7B7A3;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding: 10px 0px;
+    padding-right: 250px;
+}
+
+.main-box-text a {
+    width: 150px;
+    color: #561C24;
+    background-color: #C7B7A3;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    padding: 8px 50px;
+    font-weight: bold;
+    border: 0px;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #561C24;
+    width: 100%;
+    align-self: flex-end;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #E8D8C4;
+}
+
+#content {
+    flex: 1;
+}
+
+.footer-contact {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-contact a {
+    text-decoration: none;
+    color: #E8D8C4;
+}
+
+#menu-items {
+    color: #E8D8C4;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 100px;
+    gap: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.menu-item {
+    border: 2px solid #E8D8C4;
+    padding: 80px 40px;
+}
+
+#about-us {
+    color: #E8D8C4;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10%;
+}
+
+#about-us h2 {
+    font-size: 5em;
+    margin: 0;
+}
+
+#about-us p {
+    font-size: 2em;
+    margin: 20px 0;
+}
